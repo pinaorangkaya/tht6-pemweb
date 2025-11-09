@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZSOO KIM PORTFOLIO</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .card{
+            transition: transform 0.2s;
+        }
+
+        .card:hover{
+            transform: scale(1.05);
+        }
+
+        .profpic{
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div  class="container mx-auto p-4">
+        <div class="md:flex md:space-x-4 items-center">
+            <div class="md:w-1/3 mb-5">
+                <!-- POTO -->
+                <img src="zsookimpic.jpg" alt="zsoo kim" class="rounded-full shadow-lg mx-auto mt-4 profpic">
+            </div>
+            <div class="md:w-2/3 px-5">
+                <!-- BIO -->
+                <h2  class="text-3xl font-bold text-blue-600">ZSOO KIM</h2>
+                <p class="text-gray-700 mt-2">I have created and directed 2D/3D motion graphic content across the broadcasting, IT, and entertainment industries. I specialize in telling stories through animated graphics that convey emotion and flow, and have worked not only on hands-on production but also on external collaboration and art direction.</p>
+                <p class="text-gray-700 mt-2">Currently, I’m working as a design mentor at the Apple Developer Academy, where I support learners in UI/UX design and spatial content design based on visionOS.</p>
+            </div>
+        </div>
+        <!-- GALERIIIII WOY -->
+        <h2 class="text-5xl m-5 mx-5">Gallery</h2>
+        <div class="grid grid-cols-1 sm:gridcols-2 md:grid-cols-3 gap-4">
+            
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <img src="zsookim1.png" alt="zsookim1">
+                <div class="card-body p-4">
+                    <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <video autoplay muted loop>
+                    <source src="zsookimvid1.mp4" type="video/mp4">
+                </video>
+                <div class="card-body p-4">
+                    <p class="card-text">BTS PTD THE CITY - LAS VEGAS Official Trailer</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <img src="zsookim2.png" alt="zsookim2">
+                <div class="card-body p-4">
+                    <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <video autoplay muted loop>
+                    <source src="zsookimvid2.mp4" type="video/mp4">
+                </video>
+                <div class="card-body p-4">
+                    <p class="card-text">BTS POP-UP : MAP OF THE SOUL Official Trailer</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <img src="zsookim3.png" alt="zsookim3">
+                <div class="card-body p-4">
+                    <p class="card-text">Bighit IP Graphic Lyrics Teaser</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow md overflow-hidden card">
+                <video autoplay muted loop>
+                    <source src="zsookimvid3.mp4" type="video/mp4">
+                </video>
+                <div class="card-body p-4">
+                    <p class="card-text">BTS POP-UP : HOUSE OF BTS Official Trailer</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-5xl m-5 mx-5">Contact</h2>
+        <div class="md:flex md:space-x-4 items-center">
+            <div class="md:w-1/2">
+                <form>
+                    <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                    <input type="email" class="bg-blue-500 hover:bgblue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline mb-3" placeholder="your email" required> 
+                    <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Name</label>
+                    <input type="text" class="bg-blue-500 hover:bgblue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline mb-3" placeholder="your name" required>
+                    <label for="name" class="block text-gray-700 text-sm font-bold mb-2">What's on your mind?</label>
+                    <textarea class="w-full bg-blue-500 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline mb-3" placeholder="type your message here" name="message" id="message"></textarea>
+                    <button class="bg-blue-500 hover:bgblue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline">Send</button>
+                </form>
+            </div>
+            <div class="md:w-1/2 mx-4 mt-2">
+                <p class="text-start mb-3">Instagram: <a href="https://www.instagram.com/zs0_0.works?igsh=a29teno5b3VtNDR5" class="text-decoration-none text-blue-600">@zs0_0.works</a></p>
+                <p class="text-start mb-3">Linked In: <a href="https://www.linkedin.com/in/zsoo/?originalSubdomain=kr" class="text-decoration-none text-blue-600">jisoo K.</a></p> 
+                <p class="text-start mb-3">Email: <a href="https://whereisbori@gmail.com/" class="text-decoration-none text-blue-600">https://whereisbori@gmail.com</a></p> 
+                <p class="text-start mb-3">Behance: <a href="https://www.behance.net/z_soo" class="text-decoration-none text-blue-600">z_soo</a></p>
+                <p class="text-start mb-3">Vimeo: <a href="https://vimeo.com/zsoo" class="text-decoration-none text-blue-600">zsoo</a></p>
+                <p class="text-start mb-3">Seoul, Korea</p>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
